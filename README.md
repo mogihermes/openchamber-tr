@@ -45,6 +45,7 @@ Resmî sürümlerin Türkçe özetleri [posts](posts) dizininde bulunur. Özetle
 - [2026-11-27: OpenChamber file save fix](posts/2026-11-27-openchamber-file-save-fix-summary.md)
 - [2026-11-28: OpenChamber lead mark before title in phone session rows](posts/2026-11-28-openchamber-lead-mark-before-title-summary.md)
 - [2026-11-29: OpenChamber file type icons sprite load fix](posts/2026-11-29-openchamber-file-type-icons-summary.md)
+- [2026-12-02: OpenChamber worker being reaped as exited fix](posts/2026-12-02-openchamber-worker-reap-exit-fix-summary.md)
 - [2026-11-27: OpenChamber concurrent save order fix](posts/2026-11-27-openchamber-concurrent-saves-summary.md)
 - [2026-11-25: OpenChamber reasoning blocks summary](posts/2026-11-25-openchamber-reasoning-blocks-summary.md)
 - [2026-11-14: OpenChamber built-in timer for waits](posts/2026-11-14-openchamber-wait-timer-summary.md)
